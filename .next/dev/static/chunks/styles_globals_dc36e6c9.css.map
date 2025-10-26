@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///Users/khalidbaba/Downloads/kaffen-restaurant-cafe-react-template-2024-05-29-06-35-47-utc/kaffen/styles/globals.css"],"sourcesContent":[".swiper {\r\n  overflow: unset;\r\n  position: unset;\r\n}\r\n\r\n/* image popup */\r\nimg.mfp-img {\r\n  box-shadow: 0 0 8px rgb(0 0 0 / 60%);\r\n  position: absolute;\r\n  max-height: 392px;\r\n  padding: 0 !important;\r\n  top: 50%;\r\n  left: 50%;\r\n  transform: translate(-50%, -50%);\r\n}\r\n.mfp-img-container .mfp-content {\r\n  max-width: 400px !important;\r\n}\r\n.mfp-img-container .mfp-close {\r\n  top: -110px;\r\n  right: -24px;\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;AAMA;;;;;;;;;;AASA;;;;AAGA","debugId":null}}]
+}
